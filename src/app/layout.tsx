@@ -1,5 +1,6 @@
 import GoogleVerification from "@/components/GoogleVerification/GoogleVerification";
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 export const metadata = {
   title: "Mehmet BACIK - Frontend Developer",
@@ -21,6 +22,7 @@ export default function RootLayout({
         <div className="flex">
           <div className="flex-1">{children}</div>
           <Analytics />
+          <SpeedInsights/>
         </div>
       </body>
     </html>
