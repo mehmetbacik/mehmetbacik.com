@@ -91,7 +91,6 @@ export const technologyData = {
       "Project management focuses on planning, tracking, and coordinating tasks within development teams to ensure efficient collaboration and timely delivery of projects.",
     items: [
       { name: "Trello", icon: "logos:trello" },
-      { name: "Radar", icon: "logos:apple-app-store" },
       { name: "Jira", icon: "logos:jira" },
     ],
   },
