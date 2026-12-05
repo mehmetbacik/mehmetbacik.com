@@ -20,16 +20,16 @@ const Home: React.FC<HomeProps> = ({ id }) => {
             <Typewriter
               onInit={(typewriter) => {
                 typewriter
-                  .typeString("Frontend Developer")
-                  .pauseFor(2000)
-                  .deleteAll()
                   .typeString("Frontend Team Lead")
                   .pauseFor(2000)
                   .deleteAll()
-                  .typeString("Web Developer")
+                  .typeString("Senior Frontend Developer")
                   .pauseFor(2000)
                   .deleteAll()
                   .typeString("Software Project Manager")
+                  .pauseFor(2000)
+                  .deleteAll()
+                  .typeString("E-Commerce & Technology Consultant")
                   .pauseFor(2000)
                   .deleteAll()
                   .start();
