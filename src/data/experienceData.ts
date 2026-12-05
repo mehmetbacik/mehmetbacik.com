@@ -5,94 +5,81 @@ export const experienceData: ExperienceItem[] = [
     title: "Frontend Developer",
     company: "WPP Production",
     date: "Jan 2025 - Present",
-    description: `As a Frontend Developer, I develop interactive and high-impact web interfaces that bring global advertising campaigns to life. 
-    I create multilingual, cross-platform applications tailored to different cultures and localization needs, ensuring content resonates with diverse audiences.
-    My work focuses on delivering fast, scalable, and seamless frontend solutions integrated with production and marketing platforms. I also prioritize 
-    performance optimization, cross-device compatibility, and presenting creative assets effectively, using Agile practices to accelerate development and 
-    exceed client expectations.`,
-    technology: "Javascript - CSS - HTML - SVN - Python - VSCode - Radar",
+    description: `Developing and maintaining high-impact web interfaces for global advertising and marketing campaigns. Building multilingual and cross-platform web applications that support diverse localization requirements and deliver consistent user experiences across different markets.
+    My responsibilities include implementing frontend solutions, optimizing application performance, ensuring cross-browser and cross-device compatibility, and maintaining high standards of code quality. I collaborate with creative, production, and technical teams to deliver scalable digital experiences aligned with project requirements.`,
+    technology: "JavaScript - CSS - HTML - SVN - Python - Visual Studio Code - Radar",
     logo: "/img/wpp.jpg",
   },
   {
     title: "Frontend Team Lead",
     company: "Ekspar",
     date: "Nov 2023 - Jul 2024",
-    description: `As a Frontend Team Lead, I led the development of responsive and high-performance user interfaces, 
-    ensuring seamless integration with complex data models. I guided teams in delivering technically robust solutions on time, 
-    applying Agile methodologies to optimize workflows. My work involved managing frontend architecture, improving code quality, 
-    and enhancing user experience across multiple challenging projects.`,
-    technology:
-      "React.js - Typescript - Next.js - Vite - React Router - Redux - SWR - SASS - TailwindCSS - HTML - CSS - Javascript - Node.js - npm - Swagger - Git - VSCode - Azure Devops",
+    description: `Led frontend development initiatives and coordinated the delivery of scalable, high-performance web applications within an Agile environment. Guided frontend development practices, established coding standards, and contributed to architectural decisions to improve code quality, maintainability, and application performance.
+    Worked closely with backend developers and cross-functional teams to integrate complex APIs and data models into intuitive user interfaces. Focused on improving development workflows, enhancing user experience, and delivering reliable solutions for insurance technology (InsurTech) and claims management systems.`,
+    technology: "React - TypeScript - Next.js - Vite - React Router - Redux - SWR - Sass - Tailwind CSS - HTML - CSS - JavaScript - Node.js - npm - Swagger - Git - Visual Studio Code - Azure DevOps",
     logo: "/img/ekspar.jpg",
   },
   {
     title: "Frontend Developer",
     company: "Hogarth",
     date: "Aug 2022 - Oct 2023",
-    description: `As a Frontend Developer, I specialized in developing dynamic and attention-grabbing web 
-      interfaces to effectively present advertising campaigns. I designed and built multilingual web applications that catered 
-      to different languages and cultures, ensuring compliance with localization requirements. My role involved creating high-performance 
-      solutions and integrating them with various advertising platforms and tools to deliver seamless user experiences. Additionally, 
-      I focused on optimizing frontend performance, enhancing cross-browser compatibility, and presenting creative content effectively. 
-      I utilized Agile methodologies to streamline development processes and deliver innovative features that met both client expectations 
-      and industry standards.`,
-    technology:
-      "HTML - CSS - Javascript - SVN - Python - Docker - VSCode - Radar",
+    description: `Developed interactive and responsive web interfaces for global advertising and marketing campaigns. Built multilingual web applications tailored to different markets, ensuring consistency across languages, cultures, and localization requirements.
+    Collaborated with creative and technical teams to transform campaign concepts into functional digital experiences. Focused on frontend performance optimization, cross-browser compatibility, and delivering maintainable solutions that aligned with project requirements and user expectations.`,
+    technology: "HTML - CSS - JavaScript - SVN - Python - Docker - Visual Studio Code - Radar",
     logo: "/img/hogarth.jpg",
   },
   {
     title: "Frontend Developer",
     company: "T-Soft",
     date: "May 2018 - Aug 2022",
-    description: `As a Frontend Developer, I focused on creating user-friendly and visually appealing web interfaces 
-    to enhance the online shopping experience. I developed and implemented high-performance solutions for critical areas such as product pages, 
-    shopping carts, and checkout processes, ensuring smooth and responsive interactions across various devices and platforms. My role involved 
-    coding and developing e-commerce websites, optimizing frontend performance, and fixing bugs to ensure usability. I also collaborated with 
-    cross-functional teams to integrate with backend systems and third-party services, aiming to drive user engagement and conversion rates 
-    through innovative features that met market demands and business goals.`,
-    technology:
-      "Vue.js - Angular - Vue Router - Vuex - SASS - Bootstrap - HTML - CSS - Javascript - Jquery - PHP - MySQL - Node.js - npm - Figma - Sketch - Adobe Xd - Zeplin - VSCode - Trello",
+    description: `Developed and maintained e-commerce web interfaces, focusing on usability, performance, and seamless shopping experiences. Worked on key e-commerce components, including product pages, shopping carts, checkout processes, and responsive storefronts across different devices.
+    Collaborated with backend developers and cross-functional teams to integrate APIs and third-party services, implement new features, and improve existing functionalities. Focused on frontend performance optimization, responsive design, and user experience improvements to support business objectives and enhance the overall digital commerce experience.`,
+    technology: "Vue.js - Angular - Vue Router - Vuex - Sass - Bootstrap - HTML - CSS - JavaScript - jQuery - PHP - MySQL - Node.js - npm - Figma - Sketch - Adobe XD - Zeplin - Visual Studio Code - Trello",
     logo: "/img/tsoft.jpg",
   },
   {
     title: "Software Project Manager",
     company: "T-Soft",
-    date: "May 2018 - Apr 2020",
-    description: `As a Software Project Manager, Managed the end-to-end delivery of e-commerce software projects, from planning and requirement analysis to deployment. 
-    I coordinated cross-functional teams, oversaw timelines, and delivered high-quality, scalable solutions that met client needs, while 
-    driving efficiency and innovation in every project.`,
-    technology: "Jira - Trello - Azure Devops",
+    date: "May 2018 - Oct 2020",
+    description: `Managed the end-to-end lifecycle of e-commerce software projects, from requirements analysis and project planning to development coordination and delivery. Worked closely with clients, developers, and cross-functional teams to define project requirements, prioritize tasks, manage timelines, and ensure alignment with business objectives.
+    Coordinated development processes, monitored project progress, and facilitated communication between stakeholders to support timely and successful project delivery. Focused on improving workflows, managing project expectations, and delivering scalable software solutions that addressed client needs.`,
+    technology: "Jira - Trello - Azure DevOps",
+    logo: "/img/tsoft.jpg",
+  },
+  {
+    title: "E-Commerce & Technology Trainer",
+    company: "T-Soft",
+    date: "May 2018 - Aug 2020",
+    description: `Delivered training and provided guidance to businesses on e-commerce platforms, digital commerce operations, and technology-driven business processes. Helped individuals and businesses understand and effectively use e-commerce solutions, covering areas such as store management, web design, e-export, SEO, and digital marketing.
+    Supported businesses in improving their digital commerce capabilities by sharing practical knowledge, explaining platform features, and providing guidance on optimizing online operations and customer experiences.`,
+    technology: "E-Commerce - Web Development - Digital Marketing - Search Engine Optimization (SEO) - Web Design",
     logo: "/img/tsoft.jpg",
   },
   {
     title: "Software Developer",
     company: "Model",
     date: "Jun 2015 - Aug 2015",
-    description: `As a Software Developer, I specialized in modular design and data integration within ERP systems to 
-    streamline business processes and enhance operational efficiency. I developed customized software solutions tailored to meet the unique 
-    needs of businesses, optimizing workflows and improving overall system performance. My role involved designing and implementing scalable 
-    modules, integrating diverse data sources, and ensuring seamless interaction between various components of the ERP system to support 
-    business operations effectively.`,
-    technology: "C - MySQL - SublimeText",
+    description: `Contributed to the development of ERP software solutions, focusing on modular application design and database integration. Developed customized modules to support business processes, improve data management, and enhance operational efficiency.
+    Worked on integrating data across different system components and ensuring reliable communication between modules to support business operations.`,
+    technology: "C - MySQL - Sublime Text",
     logo: "/img/model.jpg",
   },
   {
     title: "Intern",
     company: "T-Soft",
     date: "Jun 2014 - Sep 2014",
-    description: `As a Intern, I helped develop user-friendly web interfaces and assist with maintaining product 
-    pages and checkout processes. My tasks included coding, testing, and debugging frontend components, as well as supporting integration with 
-    backend systems. This role provided me with valuable experience in enhancing web performance and usability.`,
-    technology: "HTML - CSS - PHP - MySQL - NotePad++ - Photoshop",
+    description: `Supported frontend development activities by building and maintaining user-friendly web interfaces. Assisted with product pages, checkout components, and other e-commerce functionalities while gaining hands-on experience in HTML, CSS, PHP, and MySQL.
+    Contributed to testing, debugging, and maintaining frontend components, gaining practical experience in web development and e-commerce systems.`,
+    technology: "HTML - CSS - PHP - MySQL - Notepad++ - Photoshop",
     logo: "/img/tsoft.jpg",
   },
 ];
 
 export const technologyIconMapping: { [key: string]: string } = {
-  "React.js": "logos:react",
+  React: "logos:react",
   "Vue.js": "logos:vue",
   Angular: "logos:angular-icon",
-  Typescript: "logos:typescript-icon",
+  TypeScript: "logos:typescript-icon",
   "Next.js": "logos:nextjs-icon",
   Vite: "logos:vitejs",
   "React Router": "logos:react-router",
@@ -100,13 +87,13 @@ export const technologyIconMapping: { [key: string]: string } = {
   Redux: "logos:redux",
   Vuex: "logos:vue",
   SWR: "logos:swr",
-  SASS: "logos:sass",
+  Sass: "logos:sass",
   Bootstrap: "logos:bootstrap",
-  TailwindCSS: "logos:tailwindcss-icon",
+  "Tailwind CSS": "logos:tailwindcss-icon",
   HTML: "logos:html-5",
   CSS: "logos:css-3",
-  Javascript: "logos:javascript",
-  Jquery: "logos:jquery",
+  JavaScript: "logos:javascript",
+  jQuery: "logos:jquery",
   "Node.js": "logos:nodejs-icon",
   Python: "logos:python",
   PHP: "logos:php",
@@ -117,18 +104,18 @@ export const technologyIconMapping: { [key: string]: string } = {
   Git: "logos:git-icon",
   Docker: "logos:docker-icon",
   Swagger: "logos:swagger",
-  "Azure Devops": "cib:azure-devops",
+  "Azure DevOps": "cib:azure-devops",
   Radar: "logos:apple-app-store",
   Trello: "logos:trello",
   Jira: "logos:jira",
   Figma: "logos:figma",
   Sketch: "logos:sketch",
-  "Adobe Xd": "logos:adobe-xd",
+  "Adobe XD": "logos:adobe-xd",
   Zeplin: "logos:zeplin",
-  VSCode: "logos:visual-studio-code",
+  "Visual Studio Code": "logos:visual-studio-code",
   Xcode: "logos:xcode",
   BBEdit: "logos:apple-app-store",
-  SublimeText: "logos:sublimetext-icon",
-  "NotePad++": "simple-icons:notepadplusplus",
+  "Sublime Text": "logos:sublimetext-icon",
+  "Notepad++": "simple-icons:notepadplusplus",
   Photoshop: "logos:adobe-photoshop",
 };
