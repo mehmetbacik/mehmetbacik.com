@@ -54,8 +54,7 @@ export const experienceData: ExperienceItem[] = [
     date: "May 2018 - Aug 2020",
     description: `Delivered training and provided guidance to businesses on e-commerce platforms, digital commerce operations, and technology-driven business processes. Helped individuals and businesses understand and effectively use e-commerce solutions, covering areas such as store management, web design, e-export, SEO, and digital marketing.
     Supported businesses in improving their digital commerce capabilities by sharing practical knowledge, explaining platform features, and providing guidance on optimizing online operations and customer experiences.`,
-    technology:
-      "E-Commerce - Web Development - Digital Marketing - Search Engine Optimization (SEO) - Web Design",
+    technology: "",
     logo: "/img/tsoft.jpg",
   },
   {
