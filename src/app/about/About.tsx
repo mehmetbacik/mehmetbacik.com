@@ -36,39 +36,30 @@ const About: React.FC<AboutProps> = ({ id }) => {
             }`}
           >
             <p>
-              As a Frontend Developer with over 7 years of experience, I have
-              dedicated my career to crafting user-centric digital solutions
-              across various industries, including E-commerce, Localization,
-              Technology, Advertising, and Insurance. My journey in these fields
-              has allowed me to gain a comprehensive understanding of how to
-              design and implement intuitive, responsive, and visually appealing
-              interfaces that cater to diverse user needs.
+              My professional experience spans over 8 years across frontend
+              development, technical leadership, software project management,
+              and e-commerce. Throughout my career, I have contributed to
+              digital products and web solutions across e-commerce,
+              localization, technology, digital advertising, InsurTech, and
+              claims management systems.
             </p>
             <p>
-              With a strong foundation in modern frontend technologies, I
-              specialize in creating seamless user experiences that prioritize
-              both functionality and aesthetic appeal. My technical expertise is
-              matched by a commitment to accessibility, performance
-              optimization, and staying current with the latest industry trends
-              and best practices. This ensures that the solutions I deliver are
-              not only cutting-edge but also reliable and efficient.
+              As a Frontend Team Lead and Senior Developer, I focus on building
+              scalable, high-performance, and user-centric web applications. My
+              technical expertise includes React, Next.js, Vue, TypeScript, and
+              modern frontend architectures, with an emphasis on clean,
+              maintainable, accessible, and performance-oriented code. I combine
+              hands-on development experience with technical leadership, project
+              coordination, and a strong understanding of business objectives.
             </p>
             <p>
-              Continuous learning and professional development are key drivers
-              in my career. I am constantly exploring new tools, frameworks, and
-              methodologies to refine my skills and stay ahead in a rapidly
-              evolving industry. This passion for growth enables me to bring
-              innovative ideas to the table and contribute meaningfully to every
-              project I undertake.
-            </p>
-            <p>
-              My goal is to enhance each project with the knowledge and
-              experience I have accumulated, ensuring that the final product
-              exceeds client expectations and delivers exceptional value. I
-              thrive in collaborative environments where creative
-              problem-solving and shared expertise lead to outstanding results.
-              I am excited about the opportunity to contribute to future
-              projects and help turn innovative visions into reality.
+              Beyond software development, I bring experience in e-commerce
+              consulting and technology training, helping businesses establish,
+              improve, and optimize their digital operations. My areas of focus
+              include e-commerce, e-export, SEO, digital marketing, UX, web
+              performance, and conversion optimization. I value continuous
+              learning, collaboration, and delivering meaningful results through
+              technology.
             </p>
           </div>
         </div>
