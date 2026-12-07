@@ -59,21 +59,12 @@ export const experienceData: ExperienceItem[] = [
   },
   {
     title: "Software Developer",
-    company: "MODEL BİLGİ İŞLEM",
+    company: "Model",
     date: "Jun 2015 - Aug 2015",
     description: `Contributed to the development of ERP software solutions, focusing on modular application design and database integration. Developed customized modules to support business processes, improve data management, and enhance operational efficiency.
     Worked on integrating data across different system components and ensuring reliable communication between modules to support business operations.`,
     technology: "C - MySQL",
     logo: "/img/model.jpg",
-  },
-  {
-    title: "Intern",
-    company: "T-Soft",
-    date: "Jun 2014 - Sep 2014",
-    description: `Supported frontend development activities by building and maintaining user-friendly web interfaces. Assisted with product pages, checkout components, and other e-commerce functionalities while gaining hands-on experience in HTML, CSS, PHP, and MySQL.
-    Contributed to testing, debugging, and maintaining frontend components, gaining practical experience in web development and e-commerce systems.`,
-    technology: "HTML - CSS - PHP - MySQL - Photoshop",
-    logo: "/img/tsoft.jpg",
   },
 ];
 
