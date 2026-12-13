@@ -3,20 +3,22 @@ import { ProjectsData } from "@/types/types";
 export const projectsData: ProjectsData = {
   frontend: [
     {
+      id: "23",
+      title: "Car Rental",
+      url: "https://github.com/mehmetbacik/car-rental",
+      description:
+        "Browse and book rental cars easily. Compare vehicle options, find the best deals, and plan your journey with a modern car rental platform.",
+      image: "/project/frontend.svg",
+      tags: ["Vue.js", "Nuxt", "TypeScript", "Sass", "Swiper"],
+    },
+    {
       id: "22",
       title: "Cooking Blog",
       url: "https://github.com/mehmetbacik/cooking-blog",
       description:
         "Cooking Blog is a modern frontend web app for discovering recipes, exploring categories, and following step-by-step cooking guides.",
       image: "/project/frontend.svg",
-      tags: [
-        "Vue.js",
-        "Nuxt",
-        "TypeScript",
-        "Sass",
-        "Vue Router",
-        "Swiper",
-      ],
+      tags: ["Vue.js", "Nuxt", "TypeScript", "Sass", "Vue Router", "Swiper"],
     },
     {
       id: "21",
@@ -460,14 +462,6 @@ export const projectsData: ProjectsData = {
         "Pemceae - Education and Culture Lifelong Learning Programme",
       image: "/project/erasmus.svg",
       tags: ["Spain", "Italy", "Romania", "Turkiye"],
-    },
-    {
-      id: "1",
-      title: "Growing Outdoor Agrotourism Learning",
-      url: "https://tbssgoal.blogspot.com/",
-      description: "Goal - Education and Culture Lifelong Learning Programme",
-      image: "/project/erasmus.svg",
-      tags: ["Spain", "Turkiye", "Bulgaria", "Slovenia"],
     },
   ],
 };
