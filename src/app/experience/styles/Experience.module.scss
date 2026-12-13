@@ -1,212 +1,641 @@
 @import "../../../styles/variables.scss";
 
 .experience {
-    min-height: 100vh;
-    padding-top: 50px;
-    padding-bottom: 50px;
+  min-height: 100vh;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  .experience_content {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
     flex-direction: column;
-    gap: 40px;
-    .experience_content {
+    align-items: center;
+    gap: 25px;
+
+    .experience_headline {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .experience_bigtitle {
+        position: absolute;
+        font-size: 7rem;
+        font-weight: bold;
+        color: rgb(0 0 0 / 10%);
+        z-index: -1;
+        white-space: nowrap;
+
+        @media (max-width: 768px) {
+          font-size: 4rem;
+        }
+
+        @media (max-width: 425px) {
+          font-size: 3rem;
+        }
+      }
+
+      .experience_title {
+        font-size: 4rem;
+        font-weight: bold;
+        color: $slate-blue;
+        white-space: nowrap;
+
+        @media (max-width: 768px) {
+          font-size: 3rem;
+        }
+
+        @media (max-width: 425px) {
+          font-size: 2rem;
+        }
+      }
+    }
+
+    .experience_intro {
+      max-width: 650px;
+      text-align: center;
+
+      p {
+        color: $gray;
+        font-size: 1rem;
+        line-height: 1.7;
+        font-weight: 400;
+      }
+
+      @media (max-width: 425px) {
+        padding: 0 5px;
+
+        p {
+          font-size: 0.9rem;
+        }
+      }
+    }
+
+    .experience_stats {
+      width: 100%;
+      max-width: 700px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 15px;
+      margin: 5px 0 20px;
+
+      .experience_stat {
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 50px;
-        @media (max-width: 425px) {
-            gap: 30px;
+        gap: 5px;
+        padding: 18px 10px;
+        background-color: $white;
+        border-radius: 8px;
+        box-shadow: rgba(99, 99, 99, 0.12) 0px 2px 8px 0px;
+        text-align: center;
+
+        .experience_stat_value {
+          color: $slate-blue;
+          font-size: 2rem;
+          font-weight: 700;
+          line-height: 1.2;
         }
-        .experience_headline {
-            position: relative;
+
+        .experience_stat_label {
+          color: $gray;
+          font-size: 0.8rem;
+          font-weight: 500;
+        }
+      }
+
+      @media (max-width: 425px) {
+        gap: 8px;
+
+        .experience_stat {
+          padding: 14px 5px;
+
+          .experience_stat_value {
+            font-size: 1.5rem;
+          }
+
+          .experience_stat_label {
+            font-size: 0.68rem;
+          }
+        }
+      }
+    }
+
+    .experience_timeline {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      position: relative;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 25px;
+        bottom: 25px;
+        left: 23px;
+        width: 2px;
+        background-color: $pale-gray;
+      }
+
+      .timeline_item {
+        width: 100%;
+        position: relative;
+        padding-left: 58px;
+
+        .timeline_marker {
+          position: absolute;
+          top: 25px;
+          left: 14px;
+          width: 20px;
+          height: 20px;
+          border: 3px solid $slate-blue;
+          border-radius: 50%;
+          background-color: $white;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          z-index: 1;
+
+          span {
+            width: 6px;
+            height: 6px;
+            background-color: $slate-blue;
+            border-radius: 50%;
+          }
+        }
+
+        .timeline_card {
+          width: 100%;
+          background-color: $white;
+          border-radius: 8px;
+          padding: 20px;
+          box-shadow: rgba(99, 99, 99, 0.15) 0px 2px 8px 0px;
+          transition: background-color 300ms ease;
+
+          &:hover {
+            background-color: $pale-gray;
+          }
+
+          .timeline_company {
             display: flex;
             align-items: center;
-            justify-content: center;
-            .experience_bigtitle {
-                position: absolute;
-                font-size: 7rem;
-                @media (max-width: 768px) {
-                    font-size: 4rem;
-                }
-                @media (max-width: 425px) {
-                    font-size: 3rem;
-                }
-                font-weight: bold;
-                color: rgb(0 0 0 / 10%);
-                z-index: -1;
-            }
-            .experience_title {
-                font-size: 4rem;
-                @media (max-width: 768px) {
-                    font-size: 3rem;
-                }
-                @media (max-width: 425px) {
-                    font-size: 2rem;
-                }
-                font-weight: bold;
-                color: $slate-blue;
-            }
-        }
-        .experience_list {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 30px;
-            .experience_list_item {
-                width: 100%;
-                cursor: pointer;
-                border-radius: 8px;
-                box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
-                transition-duration: 300ms;
-                background-color: $white;
-                &:hover {
-                    background-color: $pale-gray;
-                }
-                .experience_card {
-                    position: relative;
-                    padding: 20px;
-                    .experience_card_content {
-                        display: flex;
-                        align-items: center;
-                        gap: 25px;
-                        @media (max-width: 425px) {
-                            flex-direction: column;
-                            gap: 15px;
-                        }
-                        img {
-                            object-fit: contain;
-                        }
-                        .experience_card_text {
-                            @media (max-width: 425px) {
-                                text-align: center;
-                            }
-                            .experience_card_title {
-                                font-size: 1.2rem;
-                                color: $slate-blue;
-                                font-weight: 700;
-                                @media (max-width: 425px) {
-                                    font-size: 1rem;
-                                }
-                            }
-                            .experience_card_company {
-                                font-size: 1rem;
-                                color: $slate-blue;
-                                font-weight: 500;
-                            }
-                            .experience_card_date {
-                                font-size: 0.9rem;
-                                color: $gray;
-                                font-weight: 500;
-                                margin-bottom: 10px;
-                            }
-                            .experience_card_description{
-                                font-size: 1rem;
-                                color: $slate-blue;
-                                font-weight: 500;
-                                margin-bottom: 10px;
-                            }
-                            .experience_card_technologies {
-                                font-size: 1rem;
-                                color: $slate-blue;
-                                font-weight: 500;
-                                .experience_card_technologies_item {
-                                    display: flex;
-                                    align-items: center;
-                                    @media (max-width: 375px) {
-                                        font-size: 0.9rem;
-                                    }
-                                    @media (max-width: 425px) {
-                                        justify-content: center;
-                                    }
-                                    .remaining_technologies {
-                                        margin-left: 5px;
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-            .experience_popup {
-                position: fixed;
-                top: 0;
-                left: 0;
+            gap: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid $very-light-gray;
+
+            .timeline_logo {
+              width: 55px;
+              height: 55px;
+              min-width: 55px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 5px;
+              border: 1px solid $very-light-gray;
+              border-radius: 8px;
+              background-color: $white;
+
+              img {
                 width: 100%;
                 height: 100%;
+                object-fit: contain;
+              }
+            }
+
+            .timeline_company_info {
+              flex: 1;
+              min-width: 0;
+
+              h3 {
+                color: $slate-blue;
+                font-size: 1.1rem;
+                font-weight: 700;
+                margin-bottom: 4px;
+              }
+
+              span {
+                color: $gray;
+                font-size: 0.85rem;
+                font-weight: 500;
+              }
+            }
+
+            .timeline_position_count {
+              padding: 5px 10px;
+              border-radius: 20px;
+              background-color: $very-light-gray;
+              color: $slate-blue;
+              font-size: 0.75rem;
+              font-weight: 600;
+              white-space: nowrap;
+            }
+          }
+
+          .timeline_positions {
+            display: flex;
+            flex-direction: column;
+
+            .timeline_position {
+              width: 100%;
+              display: flex;
+              flex-direction: column;
+              gap: 9px;
+              padding: 16px 5px;
+              border: 0;
+              border-bottom: 1px solid $very-light-gray;
+              border-left: 2px solid transparent;
+              font: inherit;
+              color: inherit;
+              text-align: left;
+              cursor: pointer;
+              background: transparent;
+              transition: background-color 200ms ease, border-color 200ms ease;
+
+              &:last-child {
+                border-bottom: none;
+                padding-bottom: 5px;
+              }
+
+              &:hover,
+              &:focus-visible {
+                background-color: $very-light-gray;
+                border-left-color: $slate-blue;
+                outline: none;
+              }
+
+              &:focus-visible {
+                border-radius: 4px;
+              }
+
+              .timeline_position_main {
                 display: flex;
                 align-items: center;
-                justify-content: center;
-                z-index: 50;
-                .experience_popup_content {
-                    position: relative;
-                    background-color: $white;
-                    padding: 25px;
-                    border-radius: 8px;
-                    .close_button {
-                        position: absolute;
-                        top: 10px;
-                        right: 10px;
-                    }
-                    .experience_popup_title {
-                        font-size: 1.2rem;
-                        color: $slate-blue;
-                        font-weight: 600;
-                        margin-bottom: 12px;
-                    }
-                    .experience_popup_description {
-                        font-size: 1rem;
-                        color: $slate-blue;
-                        font-weight: 400;
-                        @media (max-width: 425px) {
-                            overflow-y: scroll;
-                            height: 300px;
-                        }
-                    }
-                    .experience_popup_tech_used {
-                        margin-top: 20px;
-                        .tech_used_title {
-                            font-size: 1rem;
-                            color: $slate-blue;
-                            font-weight: 600;
-                            margin-bottom: 10px;
-                        }
-                        .tech_used_list {
-                            display: grid;
-                            gap: 10px;
-                            @media (max-width: 425px) {
-                                overflow-y: scroll;
-                                height: 300px;
-                            }
-                            .tech_used_list_item {
-                                display: flex;
-                                align-items: center;
-                                gap: 8px;
-                                margin-bottom: 5px;
-                                .tech_used_item_title {
-                                    font-size: 1rem;
-                                    color: $slate-blue;
-                                    font-weight: 400;
-                                }
-                            }
-                        }
-                    }
+                justify-content: space-between;
+                gap: 15px;
+
+                .timeline_position_info {
+                  min-width: 0;
+
+                  h4 {
+                    color: $slate-blue;
+                    font-size: 1rem;
+                    font-weight: 700;
+                    margin-bottom: 4px;
+                  }
+
+                  span {
+                    color: $gray;
+                    font-size: 0.8rem;
+                    font-weight: 500;
+                  }
                 }
+
+                .timeline_detail_icon {
+                  flex-shrink: 0;
+                  color: $gray;
+                  font-size: 15px;
+                  transition: color 200ms ease, transform 200ms ease;
+                }
+              }
+
+              &:hover .timeline_detail_icon,
+              &:focus-visible .timeline_detail_icon {
+                color: $slate-blue;
+                transform: translate(2px, -2px);
+              }
+
+              .timeline_description {
+                color: $gray;
+                font-size: 0.85rem;
+                line-height: 1.6;
+                font-weight: 400;
+              }
+
+              .timeline_technologies {
+                display: flex;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 6px;
+
+                span {
+                  padding: 4px 8px;
+                  border-radius: 4px;
+                  background-color: $very-light-gray;
+                  color: $slate-blue;
+                  font-size: 0.72rem;
+                  font-weight: 500;
+                }
+
+                .timeline_more {
+                  background-color: transparent;
+                  color: $gray;
+                }
+              }
             }
+          }
         }
+      }
     }
-    .experience_showall {
-        .showall_button {
-            color: $slate-blue;
-            font-size: 0.9rem;
-            font-weight: 600;
-            background-color: $white;
-            border: solid 1px $slate-blue;
-            border-radius: 4px;
-            padding: 8px 10px;
-            transition-duration: 300ms;
-            box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
-            &:hover {
-                background-color: $very-light-gray;
+  }
+
+  .experience_popup {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: rgb(0 0 0 / 65%);
+    animation: popupFadeIn 200ms ease;
+
+    .experience_popup_content {
+      position: relative;
+      width: 100%;
+      max-width: 650px;
+      max-height: 85vh;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: 30px;
+      border-radius: 10px;
+      background-color: $white;
+      box-shadow: rgba(0, 0, 0, 0.2) 0px 8px 30px;
+      animation: popupSlideIn 250ms ease;
+
+      .close_button {
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        color: $gray;
+        background-color: $very-light-gray;
+        transition: color 200ms ease, background-color 200ms ease;
+
+        &:hover {
+          color: $slate-blue;
+          background-color: $pale-gray;
+        }
+      }
+
+      .popup_header {
+        padding-right: 35px;
+        margin-bottom: 20px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid $very-light-gray;
+
+        .experience_popup_title {
+          color: $slate-blue;
+          font-size: 1.35rem;
+          font-weight: 700;
+          margin-bottom: 5px;
+        }
+
+        .popup_company {
+          color: $slate-blue;
+          font-size: 1rem;
+          font-weight: 500;
+          margin-bottom: 5px;
+        }
+
+        .popup_date {
+          color: $gray;
+          font-size: 0.85rem;
+          font-weight: 500;
+        }
+      }
+
+      .popup_description {
+        color: $slate-blue;
+        font-size: 0.95rem;
+        font-weight: 400;
+        line-height: 1.8;
+        white-space: pre-line;
+      }
+
+      .experience_popup_tech_used {
+        margin-top: 25px;
+
+        .tech_used_title {
+          color: $slate-blue;
+          font-size: 1rem;
+          font-weight: 700;
+          margin-bottom: 15px;
+        }
+
+        .tech_used_list {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 12px;
+
+          .tech_used_list_item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            min-width: 0;
+
+            svg {
+              flex-shrink: 0;
+              color: $slate-blue;
             }
+
+            .tech_used_item_title {
+              color: $slate-blue;
+              font-size: 0.85rem;
+              font-weight: 400;
+              overflow-wrap: anywhere;
+            }
+          }
         }
+      }
     }
+  }
+
+  @media (max-width: 768px) {
+    padding-top: 40px;
+    padding-bottom: 40px;
+
+    .experience_content {
+      gap: 22px;
+
+      .experience_timeline {
+        gap: 20px;
+
+        .timeline_item {
+          .timeline_card {
+            padding: 16px;
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 425px) {
+    padding-top: 35px;
+    padding-bottom: 35px;
+
+    .experience_content {
+      gap: 20px;
+
+      .experience_timeline {
+        gap: 18px;
+
+        &::before {
+          left: 13px;
+        }
+
+        .timeline_item {
+          padding-left: 35px;
+
+          .timeline_marker {
+            left: 4px;
+            width: 20px;
+            height: 20px;
+          }
+
+          .timeline_card {
+            padding: 13px;
+
+            .timeline_company {
+              gap: 10px;
+              padding-bottom: 12px;
+
+              .timeline_logo {
+                width: 45px;
+                height: 45px;
+                min-width: 45px;
+              }
+
+              .timeline_company_info {
+                h3 {
+                  font-size: 0.95rem;
+                }
+
+                span {
+                  font-size: 0.75rem;
+                }
+              }
+
+              .timeline_position_count {
+                padding: 4px 7px;
+                font-size: 0.65rem;
+              }
+            }
+
+            .timeline_positions {
+              .timeline_position {
+                padding: 14px 3px;
+                gap: 8px;
+
+                .timeline_position_main {
+                  gap: 8px;
+
+                  .timeline_position_info {
+                    h4 {
+                      font-size: 0.9rem;
+                    }
+
+                    span {
+                      font-size: 0.72rem;
+                    }
+                  }
+
+                  .timeline_detail_icon {
+                    font-size: 13px;
+                  }
+                }
+
+                .timeline_description {
+                  font-size: 0.78rem;
+                }
+
+                .timeline_technologies {
+                  gap: 5px;
+
+                  span {
+                    padding: 4px 6px;
+                    font-size: 0.65rem;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .experience_popup {
+      padding: 12px;
+
+      .experience_popup_content {
+        max-height: 90vh;
+        padding: 22px 18px;
+
+        .popup_header {
+          .experience_popup_title {
+            font-size: 1.1rem;
+          }
+        }
+
+        .popup_description {
+          font-size: 0.88rem;
+          line-height: 1.7;
+        }
+
+        .experience_popup_tech_used {
+          .tech_used_list {
+            grid-template-columns: 1fr;
+            gap: 10px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@keyframes popupFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popupSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experience {
+    .experience_popup,
+    .experience_popup_content {
+      animation: none !important;
+    }
+
+    .timeline_position,
+    .timeline_detail_icon {
+      transition: none !important;
+    }
+  }
 }
